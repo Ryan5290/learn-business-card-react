@@ -1,5 +1,14 @@
 export default function Info() {
     return (
-        <h1>Info</h1>
+        <>
+        <section className="info">
+            <img src="./src/assets/profile-pic.png" alt="a photo of Laura Smith smiling at the camera"/>
+            <h1>Laura Smith</h1>
+            <h2>Frontend Developer</h2>
+            <span>laurasmith.website</span>
+            <button>Email</button>
+            <button>LinkedIn</button>
+        </section>
+        </>
     )
 }
