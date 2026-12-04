@@ -38,7 +38,9 @@ section.interests {
 }
 
 section.info > img {
-  /* width: 19.81rem; */
+  margin-inline: -1rem;     /* negate container padding */
+  max-width: none;          /* ingore the 100% */
+  width: calc(100% + 2rem); /* adds 1rem each side */
 }
 
 section.info h1 {
