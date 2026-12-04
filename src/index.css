@@ -18,15 +18,20 @@ input, button, textarea, select {
     font: inherit;
 }
 
-section.info {
+section.info,
+section.about {
   display: flex;
   flex-direction: column;
   align-items: center;
+  width: 100%;
+  max-width: 20rem;      
+  margin-inline: auto;  
+  padding-inline: 1rem; 
 }
 
 /* Info Section */
 section.info > img {
-  width: 19.81rem;
+  /* width: 19.81rem; */
 }
 
 section.info h1 {
@@ -83,4 +88,9 @@ section.info span {
 .btn-linked img {
     width: 1.5rem;
     height: 1.5rem;
+}
+
+/* About Section */
+.section.about {
+
 }
