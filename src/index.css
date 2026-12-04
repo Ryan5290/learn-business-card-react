@@ -1,0 +1,25 @@
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    line-height: 1.5;
+    /* font-family: "Inter", system-ui, sans-serif; */
+}
+
+img, picture, video, svg {
+    display: block;
+    max-width: 100%;
+}
+
+input, button, textarea, select {
+    font: inherit;
+}
+
+/* Info Section */
+section.info > img {
+  width: 19.81rem;
+  transform: scale(6);     
+  transform-origin: center top;
+}
