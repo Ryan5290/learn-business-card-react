@@ -7,8 +7,14 @@ export default function Info() {
             <h2>Frontend Developer</h2>
             <span>laurasmith.website</span>
             <div className="info-btns">
-                <button className="btn-email">Email</button>
-                <button className="btn-linked">LinkedIn</button>
+                <button className="btn-email">
+                    <img src="./src/assets/mail-icon.svg" alt=""></img>
+                    Email
+                </button>
+                <button className="btn-linked">
+                    <img src="./src/assets/linked-icon.svg" alt=""></img>
+                    LinkedIn
+                    </button>
             </div>
         </section>
         </>
