@@ -19,7 +19,8 @@ input, button, textarea, select {
 }
 
 section.info,
-section.about {
+section.about,
+section.interests {
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -93,6 +94,28 @@ section.info span {
 }
 
 /* About Section */
-.section.about {
+section.about {
+  margin-bottom: 1em;
+}
 
+section.about h2,
+section.interests h2 {
+  color: #F5F5F5;
+  font-size: 1rem;
+  font-weight: 700;
+  font-family: inherit;
+  margin: 2em 0 0.31em;
+}
+
+section.about p,
+section.interests p {
+  margin: 0;
+  font-size: 0.625rem;
+  color: #DCDCDC;
+  font-weight: 400;
+  font-family: inherit;
+}
+
+section.interests h2 {
+  margin-top: 0;
 }
