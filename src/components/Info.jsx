@@ -6,8 +6,10 @@ export default function Info() {
             <h1>Laura Smith</h1>
             <h2>Frontend Developer</h2>
             <span>laurasmith.website</span>
-            <button>Email</button>
-            <button>LinkedIn</button>
+            <div className="info-btns">
+                <button className="btn-email">Email</button>
+                <button className="btn-linked">LinkedIn</button>
+            </div>
         </section>
         </>
     )

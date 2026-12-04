@@ -5,7 +5,8 @@
 body {
     margin: 0;
     line-height: 1.5;
-    /* font-family: "Inter", system-ui, sans-serif; */
+    font-family: "Inter", system-ui, sans-serif;
+    background-color: #1A1B21;
 }
 
 img, picture, video, svg {
@@ -17,9 +18,48 @@ input, button, textarea, select {
     font: inherit;
 }
 
+section.info {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
 /* Info Section */
 section.info > img {
   width: 19.81rem;
-  transform: scale(6);     
-  transform-origin: center top;
+}
+
+section.info h1 {
+  color: white;
+  font-size: 1.56rem;
+  font-weight: 700;
+  margin: 0.5em 0 0 0;
+}
+
+section.info h2 {
+  color: #F3BF99;
+  font-size: 0.8rem;
+  font-weight: 400;
+  margin: 0;
+}
+
+section.info span {
+  color: #F5F5F5;
+  font-size: 0.625rem;
+  font-weight: 400;
+  margin: 1em 0;
+}
+
+.info-btns {
+  display: flex;
+  justify-content: space-between;
+  gap: 1em;
+}
+
+.btn-email {
+
+}
+
+.btn-linked {
+  
 }
