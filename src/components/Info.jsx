@@ -4,7 +4,7 @@ export default function Info() {
         <section className="info">
             <img src="./src/assets/profile-pic.png" alt="a photo of Laura Smith smiling at the camera"/>
             <h1>Laura Smith</h1>
-            <h2>Frontend Developer</h2>
+            <p>Frontend Developer</p>
             <span>laurasmith.website</span>
             <div className="info-btns">
                 <button className="btn-email">
